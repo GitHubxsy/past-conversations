@@ -2,9 +2,6 @@
 name: past-conversations
 description: |
   Search and recall previous conversations from OpenCode's local SQLite database using only the `opencode db` command.
-metadata:
-  openclaw:
-    emoji: 💬
 ---
 
 # Past Conversations Skill
